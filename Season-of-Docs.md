@@ -1,1 +1,3 @@
 # Idea List
+This project involves writing different algorithms in various programming languages. The repository is basically a go-to site for people looking for the implementation of specific algorithms in their favourite programming language.
+The 3-month long internship will involve writing documentation for pages that do not have any documentation and also restructuring of already written documentation. The major tasks would be documenting algorithms with their performance graph. In some cases, a comparison between different techniques would also be required.
